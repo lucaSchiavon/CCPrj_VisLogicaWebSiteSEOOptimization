@@ -1,0 +1,8 @@
+# Credenziali — NON committare mai
+Connettiti.md
+
+# File temporanei immagini
+*.jpg
+*.jpeg
+*.png
+/tmp/
